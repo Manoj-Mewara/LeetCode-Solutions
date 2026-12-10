@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/Manoj-Mewara/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/Manoj-Mewara/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2235-add-two-integers](https://github.com/Manoj-Mewara/LeetCode-Solutions/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/Manoj-Mewara/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Manoj-Mewara/LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2469-convert-the-temperature](https://github.com/Manoj-Mewara/LeetCode-Solutions/tree/master/2469-convert-the-temperature) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Manoj-Mewara/LeetCode-Solutions/tree/master/2769-find-the-maximum-achievable-number) |
@@ -155,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Manoj-Mewara/LeetCode-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2405-optimal-partition-of-string](https://github.com/Manoj-Mewara/LeetCode-Solutions/tree/master/2405-optimal-partition-of-string) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/Manoj-Mewara/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
